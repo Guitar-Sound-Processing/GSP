@@ -264,7 +264,7 @@ Default*:
 
 > ->PHR (2): OFF(0)|ON(1) 0 | Depth (0-1): 0.500 | Level (0-1000): 10.0 | Profile: (0-10) 0 | Frequency (0.2-5)(Hz): 0.250 | Duty Cycle (0-100)(%): 50.0 | Gain (0-1): 1.000
 
-Note: The current version of libDaisy does not print the character "%" through USB, as signaled in Duty Cycle, although it is correctly sent by UART serial lines.
+*Note: The current version of libDaisy does not print the character "%" through USB, as signaled in Duty Cycle, although it is correctly sent by UART serial lines.
 
 ### <h3 id="efcsft">Pitch Shifter:</h3>
 
@@ -319,7 +319,7 @@ Changes the input frequency with a [LFFG](https://github.com/Guitar-Sound-Proces
 		lfo.duty	– LFFG Duty cycle or Expression Pedal Threshold for lfo.profile = 8 (LFO_EXTERNAL)
 		gain 		– Gain
 
-Default:
+Default*:
 
 > ->VBT (9): OFF(0)|ON(1) 0 | Depth (0.1-100)(ms): 5.0 | Delay (0-1000)(ms): 1.0 | Profile: (0-10) 0 | Frequency (0.2-5)(Hz): 0.500 | Duty Cycle (0-100)(%): 50.0 | Gain (0-1): 1.000
 
